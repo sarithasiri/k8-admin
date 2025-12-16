@@ -68,3 +68,4 @@ roleRef:
   kind: ClusterRole
   name: expense
   apiGroup: rbac.authorization.k8s.io
+  # This cluster role binding
